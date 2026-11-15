@@ -1,0 +1,9 @@
+Dispositivo   : 0639:7217  bus 9 addr 19
+Stringhe      : Chrontel / Billboard / CH7217
+bcdDevice     : 96.15   bcdUSB 0201
+BOS           : Container ID: 00000000000000000000000000000000
+BOS           : Billboard: 1 alternate mode, preferred=0, VCONN=0140
+BOS           :   alt mode 0: SVID=0xff01 (DisplayPort) index=1 -> configurato OK
+BOS           : Billboard AltMode: index=0 VDO=0x00001085
+Registri 0x50 : [02]=0x96 [03]=0x15
+Application Firmware Version: 09.06.21

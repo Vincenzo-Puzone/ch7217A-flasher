@@ -1,0 +1,13 @@
+# Dump EEPROM: contengono le chiavi HDCP uniche del dock (0x7800-0x7F5F). MAI nel repo.
+dumps/
+dumps_backup_*/
+*.bin
+# Ambiente e strumenti locali
+.venv/
+tools/
+__pycache__/
+# Pacchetti originali JSAUX (solo in locale)
+originali/
+# File di terze parti (solo in locale): immagini firmware Chrontel/JSAUX e decompilato di UpdateTool
+firmware/*.IMG
+re/
