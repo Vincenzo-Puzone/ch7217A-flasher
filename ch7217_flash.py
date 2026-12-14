@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Flasher Linux per Chrontel CH7217A (dock JSAUX HB0603) via USB Billboard.
 
 Replica "FW UPDATE" di cmd/CH7216.exe (fcn.0043b970 / fcn.0043b0a0 / fcn.0043b260):

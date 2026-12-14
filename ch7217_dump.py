@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Dump della EEPROM del Chrontel CH7217A via USB Billboard.
 
 Replica la sequenza di "GET VID" di cmd/CH7216.exe (fcn.0043b4d0, fcn.0043b3f0, fcn.0043b640),

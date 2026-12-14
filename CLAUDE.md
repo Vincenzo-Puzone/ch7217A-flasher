@@ -145,3 +145,9 @@ Il rischio è il brick del video del dock. In caso di problemi resta il tool Win
 ## Repo git
 GitHub `ch7217A-flasher`. `originali/` (pacchetti JSAUX), `firmware/*.IMG`, `re/` (decompilato), `dumps/` e i file `*.bin` sono esclusi dal repo (chiavi HDCP): il backup va tenuto solo in locale.
 Setup: `python -m venv .venv && .venv/bin/pip install -r requirements.txt`.
+
+## Licenza
+Il codice di questo repo (`ch7217_flash.py`, `ch7217_dump.py` e i file scritti da noi) è rilasciato sotto
+**GNU GPL v3 o successiva** (`LICENSE`, SPDX `GPL-3.0-or-later`).
+Non sono coperti dalla GPL i file di terze parti: le immagini firmware in `firmware/` (Chrontel/JSAUX)
+e il sorgente decompilato di UpdateTool in `re/updatetool/`.
